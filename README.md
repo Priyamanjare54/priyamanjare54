@@ -4,7 +4,7 @@
 - 💻 Interested in **server-side logic, APIs, and databases**
 - 🔭 Working on improving my **coding and problem-solving skills**
 - 👯 Open to collaborating on **backend or beginner-friendly projects**
-- 📫 Reach me on [LinkedIn](https://linkedin.com/in/priya-manjare)
+- 📫 Reach me on [LinkedIn](https://linkedin.com/in/priyamanjare)
 - ⚡ Fun fact: I enjoy understanding how things work behind the scenes
 
 ---
