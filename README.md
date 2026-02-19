@@ -1,4 +1,4 @@
-## Hi there 👋 I'm Priya Manjare
+## Hi there, I'm Priya Manjare
 
 - 🌱 Currently learning **Backend Development**
 - 💻 Interested in **server-side logic, APIs, and databases**
